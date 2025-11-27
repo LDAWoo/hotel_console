@@ -1,0 +1,354 @@
+{
+  "label": {
+    "label_group_role": {
+      "select_persion": "Chọn Người Dùng"
+    }
+  },
+  "header": {
+    "search": "Tìm kiếm",
+    "changeLanguage": "Ngôn ngữ",
+    "logout": "Đăng xuất"
+  },
+  "profile": {
+    "title": "Thông tin cá nhân",
+    "fullname": "Họ và Tên",
+    "date_of_birth": "Ngày sinh",
+    "phone": "Điện thoại"
+  },
+  "login": {
+    "title": "Đăng Nhập",
+    "loginInfo": "",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "remember_me": "Nhớ tôi",
+    "forgot_password": "Quên mật khẩu",
+    "login_btn": "Đăng Nhập",
+    "messages": {
+      "login_success": "Đăng nhập thành công",
+      "login_fail": "Đăng nhập thất bại"
+    }
+  },
+  "forgot_password": {
+    "back_btn": "Quay lại",
+    "forgot_btn": "Tao lại mật khẩu",
+    "email": "Email",
+    "title": "Quên mật khẩu",
+    "description": "Nhập email của bạn để tạo lại mật khẩu",
+    "fields_error": "Vui lòng nhập email của bạn",
+    "messages": {
+      "success": "Tạo lại mật khẩu thành công",
+      "fail": "Tạo lại mật khẩu thất bại"
+    }
+  },
+  "user": {
+    "user": "Người Dùng",
+    "fullname": "Họ và Tên",
+    "firstName": "Họ",
+    "lastName": "Tên",
+    "status": "Trạng Thái",
+    "group": "Nhóm",
+    "phone": "Số điện thoại",
+    "action": "Hành Động",
+    "active": "Hoạt Động",
+    "in_active": "Không Hoạt Động",
+    "find": "Tìm Kiếm",
+    "modal": {
+      "title": "Thêm Người Dùng",
+      "message": {
+        "user_message": "Vui lòng nhập họ và tên của bạn!",
+        "email_message1": "Vui lòng nhập email của bạn!",
+        "email_message2": "Email không hợp lệ!",
+        "phone_message": "Vui lòng nhập số điện thoại của bạn!",
+        "phone_message1": "Số điện thoại không hợp lệ!",
+        "password_message": "Vui lòng nhập mật khẩu của bạn!",
+        "password_message1": "Mật khẩu phải có ít nhất 8 ký tự!",
+        "password_message2": "Mật khẩu phải có ít nhất 1 chữ hoa!",
+        "password_message3": "Mật khẩu phải có ít nhất 1 chữ thường!",
+        "password_message4": "Mật khẩu phải có ít nhất 1 số!",
+        "password_message5": "Mật khẩu phải có ít nhất 1 ký tự đặc biệt!",
+        "password_retype_massager": "Vui lòng nhập lại mật khẩu của bạn!",
+        "password_retype_massager2": "Mật khẩu không đúng!"
+      },
+      "input": {
+        "placeholder_user": "Họ và Tên",
+        "placeholder_phone": "Số điện thoại",
+        "placeholder_password": "Mật khẩu",
+        "placeholder_password_retype": "Nhập lại Mật khẩu"
+      },
+      "button": {
+        "save": "Lưu",
+        "cancel": "Hủy"
+      }
+    },
+    "input": {
+      "placeholder_user": "Nhập địa chỉ email",
+      "checked": "Đang hoạt động"
+    },
+    "button": {
+      "find_user": "Tìm Người Dùng",
+      "add_user": "Thêm Người Dùng"
+    },
+    "success": {
+      "message1": "Người dùng đã được kích hoạt!"
+    },
+    "error": {
+      "message1": "Người dùng đã bị khóa!"
+    }
+  },
+  "user_group": {
+    "title": "Nhóm Người Dùng",
+    "input": {
+      "phone_number": "Số điện thoại",
+      "select_group": "Chọn nhóm",
+      "current_group": "Nhóm hiện tại",
+      "placeholder_user": "Nhập tên người dùng",
+      "checked": "Đã chọn"
+    },
+    "button": {
+      "save": "Lưu",
+      "back": "Quay Lại",
+      "add_user": "Thêm Người Dùng"
+    },
+    "success": {
+      "message1": "Người dùng đã được kích hoạt!"
+    },
+    "error": {
+      "message1": "Người dùng đã bị khóa!"
+    },
+    "waring": {
+      "message1": "Chọn quyền trước khi!"
+    }
+  },
+  "group": {
+    "title": "Quản Lý Nhóm",
+    "input": {
+      "search": "Tìm Nhóm",
+      "select": "Chọn Nhóm"
+    },
+    "addrole": {
+      "title": "Cấu Hình Vai Trò cho",
+      "select_permission": "Chọn Quyền",
+      "list_permission": "Danh Sách Quyền"
+    },
+    "table": {
+      "name": "Tên",
+      "description": "Mô Tả",
+      "status": "Trạng Thái"
+    },
+    "button": {
+      "add_group": "Thêm Nhóm",
+      "add_role": "Thêm quyền",
+      "cancel": "Hủy"
+    }
+  },
+  "default": {
+    "fail": "Thất bại"
+  },
+  "common": {
+    "oops": "Oops!"
+  },
+  "error404": {
+    "title": "404",
+    "message": "Trang không tồn tại",
+    "comeBack": "Quay lại trang chủ"
+  },
+  "error403": {
+    "title": "403",
+    "message": "Truy cập bị chặn",
+    "comeBack": "Quay lại trang chủ"
+  },
+  "notification": {
+    "MSG_001": "Lấy danh sách người dùng thất bại!",
+    "MSG_002": "Lấy thông tin người dùng thất bại!",
+    "MSG_003": "Thêm người dùng thành công!",
+    "MSG_004": "Thêm người dùng thất bại!",
+    "MSG_005": "Thêm nhóm thành công!",
+    "MSG_006": "Thêm nhóm thất bại!",
+    "MSG_007": "Kích hoạt người dùng thất bại!",
+    "MSG_008": "Xóa người dùng thất bại!",
+    "MSG_009": "Lấy quyền người dùng thất bại!",
+    "MSG_010": "Thêm quyền vào nhóm thành công!",
+    "MSG_011": "Thêm quyền vào nhóm thất bại!",
+    "MSG_099": "Thao tác thành công!",
+    "MSG_100": "Thao tác thất bại!",
+    "MSG_101": "Load liệu thành công",
+    "MSG_102": "Cập nhật thành công",
+    "MSG_103": "Thêm Mới thành công",
+    "MSG_104": "Xóa thành công",
+    "MSG_105": "Load dữ liệu thất bại",
+    "MSG_106": "Cập nhật thất bại",
+    "MSG_107": "Thêm mới thất bại",
+    "MSG_108": "Xóa thất bại"
+  },
+  "headingcontent": {
+    "heading": "phần mở đầu",
+    "input": {
+      "Heading_Content": "vui lòng nhập nội dung"
+    },
+    "title_heading": "tiêu đề",
+    "createBy": "được tạo bởi",
+    "createDate": "ngày tạo",
+    "url_heading": "đường dẫn url",
+    "lastby": "được sửa bởi",
+    "language": "ngôn ngữ",
+    "funciton": " chức năng",
+    "button": {
+      "search": "Tìm kiếm",
+      "addheading": "Thêm tiêu đề",
+      "edit": "Sửa",
+      "delete": "Xóa"
+    }
+  },
+  "titleContent": {
+    "content": "Nội dung",
+    "input": {
+      "find_content": "vui lòng nhập nội dung"
+    },
+    "content_heading": "Nội dung",
+    "createBy": "được tạo bởi",
+    "createDate": "ngày tạo",
+    "title": "Tiêu đề",
+    "lastby": "được sửa bởi",
+    "language": "ngôn ngữ",
+    "funciton": " chức năng",
+    "description": "Mô tả",
+    "button": {
+      "search": "Tìm kiếm",
+      "addcontent": "Thêm tiêu đề",
+      "edit": "Sửa",
+      "delete": "Xóa"
+    }
+  },
+  "description": {
+    "descriptions": "mô tả",
+    "input": {
+      "find_descriptions": "vui lòng nhập nội dung"
+    },
+    "title_description": "tiêu đề mô tả",
+    "language": "ngôn ngữ",
+    "content_descripton": "nội dung",
+    "createBy": "được tạo bởi",
+    "createDate": "ngày tạo",
+    "lastby": "được sửa bởi",
+    "funciton": " chức năng",
+    "button": {
+      "add_description": "Thêm tiêu đề",
+      "edit": "Sửa",
+      "delete": "Xóa"
+    }
+  },
+  "slogan": {
+    "slogann": "Slogan",
+    "tiltle_slogan": "nội dung",
+    "button": {
+      "add_slogan": "Thêm Mới"
+    },
+    "quote": "Trích dẫn",
+    "language": "Ngôn Ngữ",
+    "funciton": " chức năng"
+  },
+  "heading_details": {
+    "heading": "Chi Tiết ",
+    "title_headingdl": "Nội Dung",
+    "language": "Ngôn Ngữ",
+    "url_heading": "Link",
+    "button": {
+      "update": "Cập Nhật",
+      "create": "Thêm Mới"
+    },
+    "back": "Quay Lại"
+  },
+  "content_details": {
+    "content": "Chi tiết",
+    "title_conent": "Nội Dung",
+    "language": "Ngôn Ngữ",
+    "heading": "Tiêu Đề",
+    "description": "Mô Tả",
+    "back": "Quay Lại",
+    "button": {
+      "update": "Cập Nhật",
+      "create": "Thêm Mới"
+    }
+  },
+  "description_details": {
+    "description": "Chi Tiết",
+    "titleDescription": "Tiêu Đề",
+    "language": "Ngôn Ngữ",
+    "contentDescription": "Nội Dung",
+    "back": "Quay Lại",
+    "button": {
+      "update": "Cập Nhật",
+      "create": "Thêm Mới"
+    }
+  },
+  "slogan_details": {
+    "slogan": "Chi tiết",
+    "titleSlogan": "Tiêu Đề",
+    "language": "Ngôn Ngữ",
+    "Quote": "Trích Dẫn",
+    "back": "Quay Lại",
+    "button": {
+      "update": "Cập Nhật",
+      "create": "Thêm Mới"
+    }
+  },
+  "siderbar": {
+    "User": {
+      "usemanage": "Quản lý Người dùng",
+      "userbar": "Người dùng",
+      "group": "Nhóm",
+      "role": "Vai trò"
+    },
+    "GuestRequest": {
+      "guestbar": "Yêu cầu Khách"
+    },
+    "hotelbar": "Khách sạn",
+    "content": {
+      "titlecontentbar": "Quản lý Nội dung",
+      "headingbar": "Nội dung Tiêu đề",
+      "contentbar": "Nội dung",
+      "descriptionbar": "Nội dung Mô tả",
+      "sloganbar": " khẩu hiệu"
+    }
+  },
+  "columns": {
+    "hotelList": "Danh sách khách sạn",
+    "number": "STT",
+    "hotelName": "Tên khách sạn",
+    "star": "Đánh Giá",
+    "address": "Địa chỉ",
+    "city": "Thành phố",
+    "currency": "Tiền tệ",
+    "language": "Ngôn ngữ",
+    "status": "Trạng thái",
+    "function": "Chức năng",
+    "createhotel": "Thêm Khách Sạn",
+    "searchhotel": "Tìm Kiếm",
+    "button": {
+      "details": "Chi tiết",
+      "room": "Phòng",
+      "connact": "Liên hệ"
+    }
+  },
+  "detailshotel": {
+    "hotelDetail": "Chi tiết Khách sạn",
+    "backToHotel": "Quay lại khách sạn",
+    "hotelName": "Tên khách sạn",
+    "address": "Địa chỉ",
+    "city": "Thành phố",
+    "language": "Ngôn ngữ",
+    "currency": "Tiền tệ",
+    "price": "Giá",
+    "star": "Đánh Giá",
+    "images": "Hình ảnh",
+    "upload": "Tải lên",
+    "description": "Mô tả",
+    "amenity": "Tiện nghi",
+    "pleaseSelect": "Vui lòng chọn",
+    "location": "Vị trí",
+    "button": {
+      "update": "Cập Nhật",
+      "create": "Thêm Mới"
+    }
+  }
+}
